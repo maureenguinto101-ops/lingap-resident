@@ -1,0 +1,5 @@
+/* Lingap Lipa - My Profile page (profile.html). Load after base.css. */
+/* Breadcrumb in the top bar */
+.bc b::after {
+  content: "My Profile";
+}

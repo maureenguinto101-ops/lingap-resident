@@ -1,0 +1,5 @@
+/* Lingap Lipa - Notifications page (notifications.html). Load after base.css. */
+/* Breadcrumb in the top bar */
+.bc b::after {
+  content: "Notifications";
+}

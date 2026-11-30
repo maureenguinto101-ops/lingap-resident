@@ -1,0 +1,82 @@
+/* Lingap Lipa - Help & Information page (help.html). Load after base.css. */
+/* Breadcrumb in the top bar */
+.bc b::after {
+  content: "Help & Information";
+}
+
+details.faq {
+  border-top: 1px solid var(--divider);
+  padding: 12px 0;
+}
+
+details.faq:first-of-type {
+  border: 0;
+}
+
+details.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+details.faq summary::after {
+  content: "+";
+  font-size: 18px;
+  line-height: 1;
+  color: var(--secondary);
+}
+
+details.faq[open] summary::after {
+  content: "–";
+}
+
+details.faq p {
+  margin-top: 8px;
+  color: var(--text2);
+}
+
+.steps {
+  counter-reset: s;
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.steps li {
+  counter-increment: s;
+  display: flex;
+  gap: 12px;
+}
+
+.steps li:before {
+  content: counter(s);
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--pale);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+details.faq summary {
+  font-size: 13px;
+}
+
+.steps li {
+  align-items: center;
+}
+
+.steps li:before {
+  background: var(--btn);
+  color: #fff;
+  border-radius: 10px;
+  font-size: 12px;
+}

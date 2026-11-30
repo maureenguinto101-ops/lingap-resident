@@ -1,0 +1,264 @@
+/* Lingap Lipa - Request Details page (request-details.html). Load after base.css. */
+/* Breadcrumb in the top bar */
+.bc b::after {
+  content: "My Requests / REQ-0230";
+}
+/* request cards */
+.rq {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--sh);
+}
+
+.rq .h {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.rq .h b {
+  font-size: 15px;
+}
+
+.rq small {
+  color: var(--text2);
+}
+
+.rq .fb {
+  background: var(--bg);
+  border-left: 3px solid var(--secondary);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.rq .fb.w {
+  border-color: var(--wait);
+  background: var(--wait-bg);
+}
+
+.rq .fb.r {
+  border-color: var(--bad);
+  background: var(--bad-bg);
+}
+
+.rl {
+  display: grid;
+  gap: 14px;
+}
+/* AI document reader */
+.drop {
+  position: relative;
+  display: block;
+  border: 2px dashed var(--input);
+  border-radius: 12px;
+  padding: 24px 16px;
+  text-align: center;
+  background: var(--bg);
+  cursor: pointer;
+  font-weight: 400;
+}
+
+.drop:hover {
+  border-color: var(--secondary);
+  background: var(--pale);
+}
+
+.drop i {
+  font-size: 30px;
+  color: var(--secondary);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.drop input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  margin: 0;
+}
+
+.ur .read {
+  display: none;
+  margin-top: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  background: var(--surface);
+}
+
+.ur:has(.smp:checked) .read,
+.ur:has(input[type="file"]:valid) .read {
+  display: block;
+}
+
+.ur:has(input[type="file"]:valid) .drop,
+.ur:has(.smp:checked) .drop {
+  border-style: solid;
+  border-color: var(--secondary);
+}
+
+.scan {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--divider);
+  overflow: hidden;
+  animation: gone 0s 1.9s forwards;
+}
+
+.scan i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--secondary);
+  animation: fill 1.8s ease-out forwards;
+}
+
+.scanl {
+  font-size: 13px;
+  color: var(--proc);
+  margin: 8px 0 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  animation: gone 0s 1.9s forwards;
+}
+
+.res {
+  animation: show 0.5s 1.9s both;
+}
+
+.res .f {
+  margin: 0;
+}
+
+.ai {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--proc);
+  background: var(--proc-bg);
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+@keyframes fill {
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes gone {
+  to {
+    opacity: 0;
+    height: 0;
+    margin: 0;
+    overflow: hidden;
+    visibility: hidden;
+  }
+}
+
+@keyframes show {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (min-width: 901px) {
+  .rq {
+    padding: 14px;
+  }
+
+  .rl {
+    gap: 10px;
+  }
+}
+
+.rl {
+  grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr));
+  gap: 14px;
+}
+
+.rq {
+  --tone: var(--secondary);
+  border-radius: 16px;
+  padding: 16px;
+  background: var(--card-bg);
+  gap: 10px;
+}
+
+.rl > .rq {
+  border-top: 3px solid var(--tone);
+}
+
+.rq:has(.b.wait) {
+  --tone: #e5ad1b;
+}
+
+.rq:has(.b.bad) {
+  --tone: #d4545b;
+}
+
+.rq .h b {
+  font-size: 13.5px;
+}
+
+.rq small {
+  font-size: 11.5px;
+}
+
+.rq .fb {
+  font-size: 12.3px;
+  border-left-width: 3px;
+  border-radius: 8px;
+  padding: 9px 12px;
+  background: var(--hdr);
+}
+
+.rq .fb.w {
+  background: var(--wait-bg);
+}
+
+.rq .fb.r {
+  background: var(--bad-bg);
+}
+
+.rq > div:last-child:has(> .btn) {
+  margin-top: auto;
+}
+
+.drop {
+  border-radius: 14px;
+  border-width: 1.5px;
+  padding: 24px 16px;
+  background: var(--hdr);
+}
+
+.drop svg {
+  width: 30px;
+  height: 26px;
+  margin: 0 auto 8px;
+  display: block;
+  color: var(--secondary);
+}
+
+.ur .read {
+  border-radius: 14px;
+  background: var(--surface);
+}

@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+    <title>Request Medicine – Lingap Lipa Resident Portal</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="css/base.css" rel="stylesheet" />
+    <link href="css/request-medicine.css" rel="stylesheet" />
+  </head>
+  <body class="ll-locked">
+    <input aria-label="Dark mode" class="chk" id="dk" type="checkbox" />
+    <input aria-label="Notifications" class="chk" id="nt" type="checkbox" />
+    <input aria-label="Profile menu" class="chk" id="pm" type="checkbox" />
+    <input aria-label="Chat assistant" class="chk" id="cb" type="checkbox" />
+    <input aria-hidden="true" class="chk" id="sub" type="checkbox" />
+    <input aria-hidden="true" class="chk" id="rg" type="checkbox" />
+    <input aria-label="Menu" class="chk" id="sbm" type="checkbox" />
+    <script src="js/theme.js"></script>
+    <header>
+      <label aria-label="Open menu" class="hbtn burger" for="sbm"><i data-lucide="menu"></i></label>
+      <a aria-label="Lingap Lipa home" class="logo" href="index.html">
+        <span
+          aria-label="Lingap Lipa – Healthy Lipa, Healthier Community"
+          class="lg"
+          role="img"
+        ></span>
+      </a>
+      <span class="portal">Resident Portal</span>
+      <div class="bc">
+        Workspace
+        <span>/</span>
+        <b></b>
+      </div>
+      <label
+        aria-label="Switch light or dark mode"
+        class="hbtn"
+        for="dk"
+        style="margin-left: auto"
+        title="Switch light / dark mode"
+      >
+        <i class="moon" data-lucide="moon"></i>
+        <i class="sun" data-lucide="sun"></i>
+      </label>
+      <label aria-label="Notifications" class="hbtn" for="nt" title="Notifications">
+        <i data-lucide="bell"></i>
+        <span class="dot">4</span>
+      </label>
+      <label aria-label="AI chatbot" class="hbtn" for="cb" title="Ask Lingap Assistant (AI)">
+        <i data-lucide="bot"></i>
+      </label>
+      <span class="hdiv"></span>
+      <span class="hdate">
+        <i data-lucide="calendar-days"></i>
+        <span id="today">November 28, 2026</span>
+      </span>
+      <label class="me" for="pm">
+        <span class="av">ML</span>
+        <div>
+          <b>Maria Dela Cruz</b>
+          <small>Resident · Brgy. Marawoy</small>
+        </div>
+        <i data-lucide="chevron-down" style="font-size: 11px; color: var(--text2)"></i>
+      </label>
+      <div class="dd n">
+        <h4>Notifications</h4>
+        <a class="ni" href="request-details.html">
+          <span class="i wait"><i data-lucide="circle-help"></i></span>
+          <span>
+            More information needed for REQ-0230
+            <small>Yesterday</small>
+          </span>
+        </a>
+        <a class="ni" href="my-requests.html">
+          <span class="i ok"><i data-lucide="circle-check"></i></span>
+          <span>
+            REQ-0228 verified. Ready for release
+            <small>Nov 10</small>
+          </span>
+        </a>
+        <a class="ni" href="my-requests.html">
+          <span class="i info"><i data-lucide="pill"></i></span>
+          <span>
+            Your Losartan 50mg request is ready for release at the health center
+            <small>Nov 9</small>
+          </span>
+        </a>
+        <a class="ni" href="my-requests.html">
+          <span class="i info"><i data-lucide="inbox"></i></span>
+          <span>
+            REQ-0232 received by the Barangay Health Office
+            <small>Today</small>
+          </span>
+        </a>
+        <a class="all" href="notifications.html">View all notifications</a>
+      </div>
+      <div class="dd p">
+        <a href="profile.html">
+          <i data-lucide="user"></i>
+          My profile
+        </a>
+        <a href="account-settings.html">
+          <i data-lucide="settings"></i>
+          Account settings
+        </a>
+        <a href="#out">
+          <i data-lucide="log-out"></i>
+          Log out
+        </a>
+      </div>
+      <div aria-label="Lingap Assistant" class="chat dd c" role="dialog">
+        <div class="ch">
+          <i data-lucide="bot" style="font-size: 22px"></i>
+          <div>
+            <b>Lingap Assistant</b>
+            <small>AI chatbot · demo</small>
+          </div>
+          <label aria-label="Close chat" for="cb"><i data-lucide="x"></i></label>
+        </div>
+        <div class="cbody">
+          <div class="bub bot">
+            Hi Maria! I'm the Lingap Assistant. I can answer questions about registration, medicine
+            requests, required documents and request status.
+          </div>
+          <div class="bub me2">What documents do I need for a medicine request?</div>
+          <div class="bub bot">
+            You need a valid prescription from a licensed doctor. Upload a clear photo or PDF in
+            <b>Medicine Request</b>
+            . Our AI reads it, and barangay staff will verify it.
+          </div>
+          <div class="chips">
+            <a href="help.html">How do I request medicine?</a>
+            <a href="my-requests.html">Check my request status</a>
+            <a href="help.html">Eligibility requirements</a>
+            <a href="profile.html">Update my address</a>
+          </div>
+        </div>
+        <div class="cfoot">
+          <input aria-label="Message" disabled="" placeholder="Type your question…" type="text" />
+          <button aria-label="Send" disabled=""><i data-lucide="send"></i></button>
+        </div>
+        <div class="demo">Demo only. The chatbot is not working yet.</div>
+      </div>
+    </header>
+    <label class="bd c" for="cb"></label>
+    <label class="bd n" for="nt"></label>
+    <label class="bd p" for="pm"></label>
+    <label class="bd sbm" for="sbm"></label>
+    <div class="app">
+      <nav aria-label="Main">
+        <div class="sb-brand">
+          <span aria-label="Lingap Lipa" class="lg" role="img"></span>
+          <span class="sb-portal">Resident Portal</span>
+        </div>
+        <div class="nav-label">My portal</div>
+        <a data-nav="dash" href="index.html">
+          <i data-lucide="layout-dashboard"></i>
+          <span>Dashboard</span>
+        </a>
+        <a data-nav="request" aria-current="page" href="request-medicine.html">
+          <i data-lucide="pill"></i>
+          <span>Request medicine</span>
+        </a>
+        <a data-nav="myreq" href="my-requests.html">
+          <i data-lucide="clipboard-list"></i>
+          <span>My requests</span>
+        </a>
+        <a data-nav="history" href="request-history.html">
+          <i data-lucide="history"></i>
+          <span>Request history</span>
+        </a>
+        <a data-nav="notifs" href="notifications.html">
+          <i data-lucide="bell"></i>
+          <span>Notifications</span>
+        </a>
+        <div class="nav-label">Account</div>
+        <a data-nav="profile" href="profile.html">
+          <i data-lucide="user"></i>
+          <span>My profile</span>
+        </a>
+        <a data-nav="register" href="register.html">
+          <i data-lucide="user-plus"></i>
+          <span>Register an account</span>
+        </a>
+        <a data-nav="account" href="account-settings.html">
+          <i data-lucide="settings"></i>
+          <span>Account settings</span>
+        </a>
+        <a data-nav="help" href="help.html">
+          <i data-lucide="circle-help"></i>
+          <span>Help</span>
+        </a>
+      </nav>
+      <main>
+        <section class="pg" id="request">
+          <div class="ph">
+            <div class="eyebrow">Resident Portal</div>
+            <h1>Request Medicine</h1>
+            <p class="sub">Fill in the form and send it for barangay verification.</p>
+          </div>
+          <div class="card">
+            <h2>1. Medicine</h2>
+            <div class="two">
+              <label class="f">
+                Select medicine
+                <select data-k="med" name="med" data-change="medPick">
+                  <option value="M01">Paracetamol 500 mg tablet</option>
+                  <option value="M02">Paracetamol 250 mg/5 mL syrup</option>
+                  <option value="M03">Amoxicillin 500 mg capsule</option>
+                  <option value="M04">Amoxicillin 250 mg/5 mL suspension</option>
+                  <option value="M05" selected="">Losartan 50 mg tablet</option>
+                  <option value="M06">Amlodipine 5 mg tablet</option>
+                  <option value="M07">Metoprolol 50 mg tablet</option>
+                  <option value="M08">Metformin 500 mg tablet</option>
+                  <option value="M09">Gliclazide 30 mg tablet</option>
+                  <option value="M10">Simvastatin 20 mg tablet</option>
+                  <option value="M11">Salbutamol 2 mg tablet</option>
+                  <option value="M12">Salbutamol 1 mg/mL nebule</option>
+                  <option value="M13">Cetirizine 10 mg tablet</option>
+                  <option value="M14">Lagundi 600 mg tablet</option>
+                  <option value="M15">Carbocisteine 500 mg capsule</option>
+                  <option value="M16">Mefenamic Acid 500 mg capsule</option>
+                  <option value="M17">Oral Rehydration Salts 20.5 g sachet</option>
+                  <option value="M18">Ferrous Sulfate + Folic Acid 60 mg/400 mcg tablet</option>
+                  <option value="M19">Ascorbic Acid 500 mg tablet</option>
+                  <option value="other">Other / not listed</option>
+                </select>
+              </label>
+              <label class="f">
+                Or enter medicine name
+                <input
+                  data-k="custom"
+                  name="custom"
+                  type="text"
+                  value=""
+                  placeholder="Generic name, e.g. Salbutamol"
+                />
+              </label>
+              <label class="f">
+                Strength
+                <input
+                  data-k="strength"
+                  name="strength"
+                  type="text"
+                  value="50 mg"
+                  placeholder="e.g. 500mg"
+                />
+              </label>
+              <label class="f">
+                Formulation
+                <select data-k="form" name="form">
+                  <option value="Tablet" selected="">Tablet</option>
+                  <option value="Capsule">Capsule</option>
+                  <option value="Syrup">Syrup</option>
+                  <option value="Suspension">Suspension</option>
+                  <option value="Sachet">Sachet</option>
+                  <option value="Nebule">Nebule</option>
+                </select>
+              </label>
+              <label class="f">
+                Quantity needed
+                <input
+                  data-k="qty"
+                  name="qty"
+                  type="number"
+                  value=""
+                  placeholder="e.g. 30"
+                  min="1"
+                />
+              </label>
+            </div>
+          </div>
+          <div class="card">
+            <h2>2. Medical information</h2>
+            <div class="two">
+              <label class="f">
+                Health condition
+                <input
+                  data-k="condition"
+                  name="condition"
+                  type="text"
+                  value="Hypertension"
+                  placeholder="e.g. Hypertension"
+                />
+              </label>
+              <label class="f">
+                Known allergies
+                <input
+                  data-k="allergy"
+                  name="allergy"
+                  type="text"
+                  value="Penicillin"
+                  placeholder="e.g. Penicillin"
+                />
+              </label>
+            </div>
+            <div style="margin-top: 14px">
+              <label class="f">
+                Other medicines you are taking
+                <input
+                  data-k="others"
+                  name="others"
+                  type="text"
+                  value=""
+                  placeholder="List current medicines"
+                />
+              </label>
+            </div>
+            <div style="margin-top: 14px">
+              <label class="f">
+                Notes for the health worker
+                <textarea
+                  data-k="notes"
+                  name="notes"
+                  placeholder="Anything we should know?"
+                ></textarea>
+              </label>
+            </div>
+          </div>
+          <div class="card">
+            <h2>
+              3. Prescription or supporting documents
+              <span class="help" style="font-weight: 400">(optional)</span>
+            </h2>
+            <div class="ur">
+              <input
+                aria-label="Use sample document"
+                class="chk smp"
+                id="smp_request"
+                type="checkbox"
+                data-change="sample"
+                data-id="request"
+              />
+              <label class="drop">
+                <i data-lucide="cloud-upload"></i>
+                <b>Tap to upload your prescription or supporting document (if you have one)</b>
+                <br />
+                <small style="color: var(--text2)">Photo or PDF · max 10 MB</small>
+                <input
+                  accept="image/*,.pdf"
+                  aria-label="Upload document"
+                  required=""
+                  type="file"
+                  data-change="file"
+                  data-id="request"
+                />
+              </label>
+              <div class="row" style="margin-top: 10px; justify-content: center">
+                <label class="btn s sm" for="smp_request" style="cursor: pointer">
+                  <i data-lucide="flask-conical"></i>
+                  Try with a sample document
+                </label>
+              </div>
+              <div class="read">
+                <span class="ai">
+                  <i data-lucide="sparkles"></i>
+                  AI Document Reader
+                </span>
+                <p class="scanl">
+                  <i data-lucide="loader"></i>
+                  Reading your document…
+                </p>
+                <div class="scan" style="margin-top: 8px"><i></i></div>
+                <div class="res">
+                  <p class="sub ll-read" style="margin: 12px 0"></p>
+                  <div class="note" style="margin-top: 14px">
+                    <i data-lucide="info"></i>
+                    <span>
+                      AI results are suggestions only. The Barangay Health Office staff will verify
+                      your document.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="ll-err" role="alert" hidden=""></p>
+          <div class="row">
+            <button type="button" class="btn" data-act="submit">
+              <i data-lucide="send"></i>
+              Submit for barangay verification
+            </button>
+            <a class="btn o" href="index.html">Cancel</a>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div class="modal sub">
+      <div class="box" style="text-align: center">
+        <span
+          class="ic g"
+          style="
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            margin: 0 auto;
+            display: grid;
+            place-items: center;
+            font-size: 26px;
+            background: var(--ok-bg);
+            color: var(--ok);
+          "
+        >
+          <i data-lucide="circle-check"></i>
+        </span>
+        <h2 style="font-size: 20px">Request submitted</h2>
+        <p class="sub">
+          REQ-0233 was sent to the Barangay Health Office for verification. You will be notified of
+          any update.
+        </p>
+        <div class="row" style="justify-content: center">
+          <a class="btn" href="my-requests.html">
+            <i data-lucide="clipboard-list"></i>
+            View my requests
+          </a>
+          <label class="btn o" for="sub" style="cursor: pointer">Close</label>
+        </div>
+      </div>
+    </div>
+    <div class="modal rg">
+      <div class="box" style="text-align: center">
+        <span
+          class="ic g"
+          style="
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            margin: 0 auto;
+            display: grid;
+            place-items: center;
+            font-size: 26px;
+            background: var(--ok-bg);
+            color: var(--ok);
+          "
+        >
+          <i data-lucide="circle-check"></i>
+        </span>
+        <h2 style="font-size: 20px">Registration submitted</h2>
+        <p class="sub">
+          Your account will be verified by the Barangay Health Office. You can sign in once it is
+          approved.
+        </p>
+        <div class="row" style="justify-content: center">
+          <a class="btn" href="index.html">Go to dashboard</a>
+          <label class="btn o" for="rg" style="cursor: pointer">Close</label>
+        </div>
+      </div>
+    </div>
+    <div class="modal out" id="out">
+      <div class="box">
+        <span aria-label="Lingap Lipa" class="lg big" role="img"></span>
+        <h2 style="font-size: 20px">You've been logged out</h2>
+        <p class="sub">Sign in again to continue to the Resident Portal.</p>
+        <div class="two" style="text-align: left">
+          <label class="f">
+            Mobile or email
+            <input placeholder="Mobile or email" type="text" />
+          </label>
+          <label class="f">
+            Password
+            <input placeholder="" type="password" />
+          </label>
+        </div>
+        <div class="row" style="justify-content: center; margin-top: 16px">
+          <a class="btn" href="index.html">Sign in</a>
+          <a class="btn o" href="register.html">Register an account</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    <div hidden id="tip" role="tooltip"></div>
+    <script src="js/common.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/portal.js"></script>
+  </body>
+</html>
